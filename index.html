@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Hut | Premium Delivery</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar hidden" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-red">Pizza</span><span class="logo-black">Hut</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#deals">Exclusive Deals</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#about">Our Story</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" aria-label="Cart">
+                    <i class="ph ph-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <div class="hamburger">
+                    <i class="ph ph-list"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content hidden">
+            <div class="hero-badge">New Flavors Arrived</div>
+            <h1 class="hero-title">Experience the <br> <span class="text-highlight">Ultimate Slice</span></h1>
+            <p class="hero-subtitle">Wood-fired perfection delivered straight to your door in under 30 minutes. Hot, fresh, and uncompromisingly delicious.</p>
+            <div class="hero-cta-group">
+                <a href="#menu" class="btn btn-primary">Order Now <i class="ph ph-arrow-right"></i></a>
+                <a href="#deals" class="btn btn-secondary">View Combos</a>
+            </div>
+        </div>
+        <!-- Decorative Elements -->
+        <div class="floating-element el-1"></div>
+        <div class="floating-element el-2"></div>
+    </header>
+
+    <!-- Deals/Packages Section -->
+    <section id="deals" class="section deals-section">
+        <div class="container">
+            <div class="section-header hidden">
+                <h2 class="section-title">Exclusive <span class="text-highlight">Packages</span></h2>
+                <p class="section-desc">Curated combinations for every craving, crafted to perfection.</p>
+            </div>
+
+            <div class="deals-grid">
+                <!-- Deal 1 -->
+                <div class="deal-card hidden" style="--delay: 0.1s">
+                    <div class="deal-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?q=80&w=2070&auto=format&fit=crop" alt="Solo Crunch" class="deal-img">
+                        <div class="deal-badge">Popular</div>
+                    </div>
+                    <div class="deal-content">
+                        <h3 class="deal-title">Solo Crunch Box</h3>
+                        <p class="deal-desc">1 Personal Pan Pizza, 2 Garlic Breadsticks, 1 Canned Beverage.</p>
+                        <div class="deal-footer">
+                            <span class="deal-price">$12.99</span>
+                            <button class="btn btn-sm add-to-cart-btn" data-item="Solo Crunch Box" data-price="12.99">Add <i class="ph ph-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 2 -->
+                <div class="deal-card featured-deal hidden" style="--delay: 0.2s">
+                    <div class="deal-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=2070&auto=format&fit=crop" alt="Family Feast" class="deal-img">
+                        <div class="deal-badge signature">Signature</div>
+                    </div>
+                    <div class="deal-content">
+                        <h3 class="deal-title">The Grand Feast</h3>
+                        <p class="deal-desc">2 Large Premium Pizzas, 1 Family Pasta, Garlic Bread, and a 2L Drink.</p>
+                        <div class="deal-footer">
+                            <div class="price-stack">
+                                <span class="deal-price-old">$55.00</span>
+                                <span class="deal-price">$45.99</span>
+                            </div>
+                            <button class="btn btn-sm add-to-cart-btn" data-item="The Grand Feast" data-price="45.99">Add <i class="ph ph-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 3 -->
+                <div class="deal-card hidden" style="--delay: 0.3s">
+                    <div class="deal-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?q=80&w=2070&auto=format&fit=crop" alt="Midnight Craze" class="deal-img">
+                    </div>
+                    <div class="deal-content">
+                        <h3 class="deal-title">Midnight Craze</h3>
+                        <p class="deal-desc">1 Medium Pizza, Spicy Chicken Wings (6pcs), and Chocolate Lava Cake.</p>
+                        <div class="deal-footer">
+                            <span class="deal-price">$24.99</span>
+                            <button class="btn btn-sm add-to-cart-btn" data-item="Midnight Craze" data-price="24.99">Add <i class="ph ph-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu-section dark-bg">
+        <div class="container">
+            <div class="section-header hidden">
+                <h2 class="section-title text-white">Our Signature <span class="text-highlight">Pizzas</span></h2>
+                <p class="section-desc text-light">Hand-tossed, stone-baked masterpieces.</p>
+            </div>
+
+            <div class="menu-categories hidden">
+                <button class="category-btn active">All</button>
+                <button class="category-btn">Meat Lovers</button>
+                <button class="category-btn">Vegetarian</button>
+                <button class="category-btn">Spicy</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Item 1 -->
+                <div class="menu-item hidden">
+                    <div class="menu-img-container">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1981&auto=format&fit=crop" alt="Pepperoni" class="menu-item-img">
+                        <div class="menu-item-overlay">
+                            <button class="add-btn round-btn add-to-cart-btn" data-item="Classic Pepperoni" data-price="18.99"><i class="ph ph-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Classic Pepperoni</h4>
+                            <span class="menu-item-price">$18.99</span>
+                        </div>
+                        <p class="menu-item-desc">Double pepperoni, premium mozzarella, rich tomato sauce on a crispy crust.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="menu-item hidden">
+                    <div class="menu-img-container">
+                        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=2069&auto=format&fit=crop" alt="Margherita" class="menu-item-img">
+                        <div class="menu-item-overlay">
+                            <button class="add-btn round-btn add-to-cart-btn" data-item="Truffle Margherita" data-price="16.99"><i class="ph ph-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Truffle Margherita</h4>
+                            <span class="menu-item-price">$16.99</span>
+                        </div>
+                        <p class="menu-item-desc">Fresh buffalo mozzarella, basil, san marzano tomatoes, truffle oil drizzle.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="menu-item hidden">
+                    <div class="menu-img-container">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=2070&auto=format&fit=crop" alt="Supreme" class="menu-item-img">
+                        <div class="menu-item-overlay">
+                            <button class="add-btn round-btn add-to-cart-btn" data-item="The Carnivore" data-price="22.99"><i class="ph ph-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">The Carnivore</h4>
+                            <span class="menu-item-price">$22.99</span>
+                        </div>
+                        <p class="menu-item-desc">Spicy sausage, pepperoni, smoked ham, bacon, and ground beef.</p>
+                    </div>
+                </div>
+                
+                 <!-- Item 4 -->
+                 <div class="menu-item hidden">
+                    <div class="menu-img-container">
+                        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?q=80&w=2080&auto=format&fit=crop" alt="Spicy BBQ" class="menu-item-img">
+                        <div class="menu-item-overlay">
+                            <button class="add-btn round-btn add-to-cart-btn" data-item="Smoky BBQ Chicken" data-price="20.99"><i class="ph ph-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Smoky BBQ Chicken</h4>
+                            <span class="menu-item-price">$20.99</span>
+                        </div>
+                        <p class="menu-item-desc">Grilled chicken, red onions, cilantro, mozzarella, signature BBQ sauce.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-action hidden">
+                <button class="btn btn-outline text-white">View Full Menu</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-white">Pizza</span><span class="logo-red">Hut</span>
+                    </a>
+                    <p class="footer-desc">Crafting moments of joy, one slice at a time. The ultimate premium pizza experience.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                        <a href="#"><i class="ph ph-twitter-logo"></i></a>
+                        <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h5 class="footer-title">Explore</h5>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#deals">Combos</a></li>
+                        <li><a href="#">Locations</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h5 class="footer-title">Support</h5>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h5 class="footer-title">Join the Club</h5>
+                    <p>Subscribe for exclusive deals and secret menu items.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault()">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="ph ph-paper-plane-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pizza Hut Premium Concept. All Rights Reserved. (Self-Imagined Concept)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Toast Notification -->
+    <div id="toast" class="toast">
+        <div class="toast-icon">
+            <i class="ph-fill ph-check-circle"></i>
+        </div>
+        <div class="toast-content">
+            <h6 class="toast-title">Added to Cart</h6>
+            <p class="toast-desc"><span id="toast-item">Item</span> has been added.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
